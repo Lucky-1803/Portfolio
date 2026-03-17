@@ -78,7 +78,7 @@ function Hero() {
           transition={{ duration: 2, ease: "easeOut" }}
           className="text-[#005ef5] drop-shadow-[0_0_10px_rgba(0,94,245,0.8)] font-bold text-right lg:w-4/5 md:w-3/5 w-full text-xl lg:text-3xl  mt-4"
         >
-          -SOFTWARE DEVELOPER
+          -WEB DEVELOPER
         </motion.p>
       </div>
 
